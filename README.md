@@ -1,4 +1,4 @@
-# ClearRide-Zimbabwe# Project Name
+# ClearRide-Zimbabwe
 
 A brief, one- to two-sentence overview of what this website does and who it is for.
 
