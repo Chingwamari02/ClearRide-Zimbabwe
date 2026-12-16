@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CleaRide Zimbabwe | Vehicle Clearing &amp; Customs Assistance at Beitbridge</title>
+  <meta name="description" content="CleaRide Zimbabwe provides vehicle import and export clearing, customs documentation, and duty estimation assistance at Beitbridge Border Post. Request a quote or book a consultation.">
+  <meta name="theme-color" content="#10283f">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CleaRide Zimbabwe | Vehicle Clearing at Beitbridge">
+  <meta property="og:description" content="Vehicle import &amp; export clearing, customs documentation, and duty calculation assistance at Beitbridge Border Post.">
+  <meta property="og:image" content="clearide-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon (uses existing logo until a dedicated 32x32 icon is added) -->
+  <link rel="icon" type="image/png" href="clearide-logo.png">
+
+  <!-- Structured Data for Local Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "CleaRide Zimbabwe",
+    "description": "Independent vehicle import and export clearing assistance, customs documentation guidance, and duty calculations at Beitbridge Border Post.",
+    "areaServed": "Beitbridge Border Post, Zimbabwe",
+    "telephone": "+263780612881",
+    "email": "CleaRidezimbabwe@gmail.com",
+    "priceRange": "US$200 - US$300 (service fee only)"
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #10283f;
+      --navy2: #173d59;
+      --teal: #0d4380;
+      --mint: #edf3fa;
+      --red: #e31818;
+      --green: #138a32;
+      --gold: #f2c400;
+      --ink: #182735;
+      --muted: #526475;
+      --paper: #f6f9fb;
+      --white: #ffffff;
+      --line: #e2e9ee;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: auto; }
+
+    /* Header & Navigation */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 1.12rem;
+    }
+    .logo {
+      width: 500px;
+      height: 58px;
+      object-fit: contain;
+      display: block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: #405365;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .menu-toggle {
+      display: none;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 1.15rem;
+      color: var(--navy);
+      cursor: pointer;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 9px;
+      padding: 12px 20px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    }
+    .btn:active { transform: translateY(0); }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-primary:hover { background: #092f5c; transform: translateY(-1px); }
+    .btn-whatsapp { background: #189e59; color: #fff; }
+    .btn-whatsapp:hover { background: #138249; transform: translateY(-1px); }
+    .btn-outline { border: 1px solid #cbd9e2; color: var(--navy); background: #fff; }
+    .btn-outline:hover { border-color: var(--teal); background: var(--mint); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(115deg, rgba(7, 30, 68, 0.97), rgba(13, 67, 128, 0.9)),
+                  radial-gradient(circle at 85% 20%, #138a32, transparent 38%);
+      color: #fff;
+      padding: 84px 0 80px;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+      gap: 50px;
+    }
+    .eyebrow {
+      color: #f4d21b;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      font-size: 0.76rem;
+    }
+    h1 {
+      font-size: clamp(2.25rem, 4.8vw, 4.1rem);
+      line-height: 1.08;
+      margin: 14px 0 20px;
+      letter-spacing: -1.3px;
+    }
+    .hero p { font-size: 1.07rem; color: #d6e3ea; max-width: 610px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .hero .btn-outline { background: transparent; color: #fff; border-color: #8aa2b2; }
+    .hero .btn-outline:hover { background: rgba(255, 255, 255, 0.1); border-color: #fff; }
+
+    .hero-card {
+      background: #fff;
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(6, 27, 44, 0.35);
+    }
+    .hero-card-badge {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: center;
+    }
+    .hero-card-badge img {
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .hero-card h2 { margin: 0 0 8px; color: var(--navy); font-size: 1.25rem; }
+    .hero-card p { font-size: 0.94rem; color: var(--muted); margin: 0 0 18px; }
+    .quick { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; }
+    .quick div { background: var(--paper); padding: 13px; border-radius: 10px; border: 1px solid #ebf0f4; }
+    .quick strong { display: block; color: var(--navy); font-size: 0.91rem; }
+    .quick span { font-size: 0.8rem; color: var(--muted); }
+
+    /* Sections */
+    section { padding: 76px 0; }
+    .section-head { text-align: center; max-width: 700px; margin: 0 auto 40px; }
+    .section-head .eyebrow { color: var(--teal); }
+    .section-head h2 { font-size: clamp(1.8rem, 3vw, 2.55rem); line-height: 1.2; color: var(--navy); margin: 10px 0; }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    /* Services */
+    .services { background: var(--paper); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 24px;
+      box-shadow: 0 8px 25px rgba(25, 52, 75, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(25, 52, 75, 0.08); }
+    .card-icon {
+      width: 45px;
+      height: 45px;
+      border-radius: 12px;
+      background: var(--mint);
+      display: grid;
+      place-items: center;
+      color: var(--teal);
+      font-size: 1.3rem;
+    }
+    .card h3 { color: var(--navy); margin: 16px 0 7px; font-size: 1.1rem; }
+    .card p { color: var(--muted); font-size: 0.93rem; margin: 0; }
+
+    .price-note {
+      margin-top: 24px;
+      background: #fff;
+      border: 1px solid #c7d9e5;
+      border-left: 4px solid var(--teal);
+      border-radius: 12px;
+      padding: 18px 22px;
+      color: #3e5363;
+      font-size: 0.92rem;
+    }
+
+    /* Process */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; counter-reset: step; }
+    .step { position: relative; padding: 4px 8px 4px 58px; }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 42px;
+      height: 42px;
+      background: var(--navy);
+      color: #fff;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+    }
+    .step h3 { margin: 0 0 6px; color: var(--navy); }
+    .step p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+
+    /* Booking */
+    .booking { background: var(--paper); }
+    .booking-grid { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 38px; align-items: start; }
+    .booking-copy h2 { font-size: 2.15rem; line-height: 1.15; color: var(--navy); margin: 8px 0 15px; }
+    .booking-copy p { color: var(--muted); }
+    .contact-pill {
+      background: var(--mint);
+      color: var(--teal);
+      padding: 11px 15px;
+      border-radius: 10px;
+      display: inline-block;
+      font-weight: 700;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    .direct-links a { color: var(--teal); font-weight: 600; }
+    .direct-links a:hover { text-decoration: underline; }
+
+    form {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 10px 30px rgba(25, 52, 75, 0.05);
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 0.86rem; font-weight: 700; color: #344b5e; }
+    input, select, textarea {
+      font: inherit;
+      font-size: 0.95rem;
+      border: 1px solid #d5e0e7;
+      border-radius: 8px;
+      padding: 11px 12px;
+      background: #fff;
+      color: var(--ink);
+      width: 100%;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #9bc4e8;
+      border-color: var(--teal);
+    }
+    textarea { min-height: 96px; resize: vertical; }
+    .form-help { font-size: 0.8rem; color: var(--muted); margin: 12px 0 15px; }
+    .form-actions { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .secondary-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    #formMessage { margin-top: 12px; font-weight: 600; min-height: 1.2em; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; align-items: center; }
+    .about-panel {
+      background: linear-gradient(145deg, var(--navy), var(--navy2));
+      color: #fff;
+      border-radius: 18px;
+      padding: 32px;
+    }
+    .about-panel h3 { font-size: 1.4rem; margin-top: 0; }
+    .check { display: flex; gap: 10px; margin: 12px 0; color: #e7f3f5; }
+    .check b { color: var(--gold); }
+    .disclaimer {
+      font-size: 0.83rem;
+      color: #556674;
+      background: #eef3f7;
+      border-left: 3px solid #8ea8b8;
+      padding: 13px 16px;
+      border-radius: 4px;
+      margin-top: 20px;
+    }
+
+    /* Footer & Floating CTA */
+    footer { background: #0c2031; color: #d9e5eb; padding: 36px 0; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; align-items: center; flex-wrap: wrap; }
+    .footer-brand { font-weight: 800; color: #fff; font-size: 1.05rem; }
+    .footer-small { font-size: 0.84rem; color: #a9bac5; margin-top: 4px; }
+    .footer-small a:hover { color: #fff; text-decoration: underline; }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: #189e59;
+      color: #fff;
+      border-radius: 50px;
+      padding: 13px 20px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.22);
+      z-index: 25;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .whatsapp-float:hover { background: #138249; transform: translateY(-2px); }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 840px) {
+      .menu-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 4%;
+        gap: 14px;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 12px 24px rgba(16, 40, 63, 0.08);
+      }
+      .nav-links.open { display: flex; }
+      .hero { padding: 64px 0; }
+      .hero-grid, .booking-grid, .about-grid { grid-template-columns: 1fr; gap: 28px; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .steps { grid-template-columns: 1fr; gap: 22px; }
+      .hero-card { max-width: 540px; }
+    }
+
+    @media (max-width: 560px) {
+      section { padding: 56px 0; }
+      .logo { width: 155px; height: 48px; }
+      .nav-actions .btn-primary { padding: 10px 14px; font-size: 0.86rem; }
+      .cards { grid-template-columns: 1fr; }
+      .form-grid, .secondary-actions { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .hero-actions .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="CleaRide Zimbabwe home">
+      <img class="logo" src="clearide-logo.png" alt="CleaRide Zimbabwe logo" width="185" height="58" loading="eager">
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a href="#booking">Book now</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#booking">Request a quote</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Vehicle clearing assistance · Beitbridge</div>
+        <h1>Make your vehicle clearance journey simpler.</h1>
+        <p>CleaRide Zimbabwe provides vehicle import and export clearing, customs documentation, import-duty calculations and assistance with customs procedures at Beitbridge Border Post.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">Book a consultation</a>
+          <a class="btn btn-outline" href="#services">Explore our services</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-badge">
+          <img src="clearide-logo.png" alt="CleaRide Zimbabwe vehicle clearing and customs assistance" width="240" height="80">
+        </div>
+        <h2>Need help clearing a vehicle?</h2>
+        <p>Tell us about the vehicle and your intended clearance. Our team can follow up to discuss the next steps and provide a tailored quotation.</p>
+        <div class="quick">
+          <div><strong>Vehicle imports</strong><span>Clearance assistance</span></div>
+          <div><strong>Documentation</strong><span>Process guidance</span></div>
+          <div><strong>Border support</strong><span>Beitbridge focus</span></div>
+          <div><strong>Personal follow-up</strong><span>Direct communication</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">What we do</div>
+        <h2>Vehicle clearing services</h2>
+        <p>Support for individuals and businesses importing or exporting vehicles through Beitbridge Border Post.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🚘</div>
+          <h3>Vehicle import clearance</h3>
+          <p>Assistance with vehicle import clearance at Beitbridge, including coordination of the information required for your case.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📄</div>
+          <h3>Documentation guidance</h3>
+          <p>Help preparing and checking relevant vehicle, ownership and customs documents for the clearance process.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🧾</div>
+          <h3>Duty and cost enquiries</h3>
+          <p>Calculation and explanation of estimated vehicle import duty based on the vehicle details and applicable assessment information.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🤝</div>
+          <h3>Border process support</h3>
+          <p>Assistance navigating customs procedures and coordinating the steps involved in vehicle clearance at Beitbridge.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🚚</div>
+          <h3>Commercial &amp; export enquiries</h3>
+          <p>Vehicle export clearing assistance for customers moving vehicles out of Zimbabwe. Requirements are confirmed case by case.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💬</div>
+          <h3>Clearance consultation</h3>
+          <p>Discuss your vehicle, import or export route, paperwork, estimated duties and intended timeframe with our team.</p>
+        </article>
+      </div>
+
+      <div class="price-note">
+        <strong>CleaRide service fee:</strong> Our indicative service charge is <strong>US$200–US$300 per vehicle</strong>, depending on the work required. Fees are negotiable and the final amount is agreed with the customer before work begins. This is CleaRide's service fee only; customs duties, taxes and other official charges are separate and depend on the vehicle and applicable assessment. Confirm official amounts with the relevant authorities.
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Simple process</div>
+        <h2>How to get started</h2>
+        <p>Share a few details and we will contact you to discuss your vehicle clearance requirements.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Send your enquiry</h3>
+          <p>Complete the booking form with your contact details and basic vehicle information.</p>
+        </div>
+        <div class="step">
+          <h3>Discuss your requirements</h3>
+          <p>We follow up to clarify the documents, vehicle details, service scope and expected costs.</p>
+        </div>
+        <div class="step">
+          <h3>Confirm the service</h3>
+          <p>Review the quotation and agreed next steps before authorising any work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="booking">
+    <div class="container booking-grid">
+      <div class="booking-copy">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Book a consultation or request a quote.</h2>
+        <p>Complete the form. It will prepare a WhatsApp message (or email) with your enquiry so you can review and send it directly to CleaRide Zimbabwe.</p>
+        <div class="contact-pill">📍 Beitbridge Border Post, Zimbabwe</div>
+        <p class="direct-links">
+          <strong>Email:</strong> <a href="mailto:CleaRidezimbabwe@gmail.com">CleaRidezimbabwe@gmail.com</a><br>
+          <strong>WhatsApp:</strong> <a href="https://wa.me/263780612881" target="_blank" rel="noopener">+263 780 612 881</a>
+        </p>
+        <p class="disclaimer">Please do not send original documents or sensitive personal information through this initial form. We will advise you on secure document-sharing arrangements if needed.</p>
+      </div>
+
+      <form id="bookingForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Full name *</label>
+            <input id="name" name="name" required placeholder="Your full name" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="phone">Your phone number *</label>
+            <input id="phone" name="phone" type="tel" required placeholder="+263..." autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="service">Service required *</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Vehicle import clearance</option>
+              <option>Documentation guidance</option>
+              <option>Duty and cost enquiry</option>
+              <option>Border process support</option>
+              <option>Commercial vehicle enquiry</option>
+              <option>Clearance consultation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="direction">Clearance direction</label>
+            <select id="direction" name="direction">
+              <option>Entering Zimbabwe</option>
+              <option>Leaving Zimbabwe</option>
+              <option>Not sure / need advice</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="make">Vehicle make and model</label>
+            <input id="make" name="make" placeholder="e.g. Toyota Corolla">
+          </div>
+          <div class="field">
+            <label for="year">Year of manufacture</label>
+            <input id="year" name="year" inputmode="numeric" placeholder="e.g. 2018">
+          </div>
+          <div class="field">
+            <label for="date">Preferred consultation date</label>
+            <input id="date" name="date" type="date">
+          </div>
+          <div class="field">
+            <label for="location">Your current location</label>
+            <input id="location" name="location" placeholder="Town / country">
+          </div>
+          <div class="field full">
+            <label for="details">Additional details</label>
+            <textarea id="details" name="details" placeholder="Tell us briefly about your vehicle or enquiry."></textarea>
+          </div>
+        </div>
+
+        <p class="form-help">* Required fields. Submitting prepares your message so you can review and send it yourself.</p>
+
+        <div class="form-actions">
+          <button class="btn btn-whatsapp" type="submit">Send enquiry via WhatsApp</button>
+          <div class="secondary-actions">
+            <button class="btn btn-outline" id="emailBtn" type="button">Send via Email instead</button>
+            <button class="btn btn-outline" id="copyBtn" type="button">Copy enquiry text</button>
+          </div>
+        </div>
+        <div id="formMessage" class="form-help" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-grid">
+      <div>
+        <div class="eyebrow">About CleaRide</div>
+        <h2 style="font-size:2.2rem;line-height:1.2;color:var(--navy)">A helpful point of contact for vehicle clearing at Beitbridge.</h2>
+        <p style="color:var(--muted)">CleaRide Zimbabwe is a vehicle clearing service provider focused on Beitbridge Border Post. We assist with vehicle imports and exports, customs documentation, import-duty calculations and guidance through customs procedures.</p>
+        <p style="color:var(--muted)">Our indicative service fee is US$200–US$300 per vehicle, negotiable according to the work involved. We discuss the scope and agree the final service fee with each customer before proceeding. Official duties and taxes are separate.</p>
+      </div>
+      <div class="about-panel">
+        <h3>Our service approach</h3>
+        <div class="check"><b>✓</b><span>Clear communication from first enquiry</span></div>
+        <div class="check"><b>✓</b><span>Service quotations discussed before work begins</span></div>
+        <div class="check"><b>✓</b><span>Support focused on Beitbridge vehicle clearance</span></div>
+        <div class="check"><b>✓</b><span>Customer updates and practical guidance</span></div>
+        <p class="footer-small" style="margin-top:18px">CleaRide Zimbabwe is an independent service provider and is not a government department or customs authority. Customs duties and taxes are determined by the relevant authorities.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div>
+      <div class="footer-brand">CleaRide Zimbabwe</div>
+      <div class="footer-small">Vehicle clearing assistance · Beitbridge Border Post</div>
+      <div class="footer-small">
+        <a href="mailto:CleaRidezimbabwe@gmail.com">CleaRidezimbabwe@gmail.com</a> ·
+        <a href="https://wa.me/263780612881" target="_blank" rel="noopener">+263 780 612 881</a>
+      </div>
+    </div>
+    <div class="footer-small">© <span id="yearNow"></span> CleaRide Zimbabwe. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" id="floatWhatsApp" href="https://wa.me/263780612881" target="_blank" rel="noopener" aria-label="Chat with CleaRide Zimbabwe on WhatsApp">WhatsApp us</a>
+
+<script>
+  const CLEARIDE_WHATSAPP_NUMBER = "263780612881";
+  const CLEARIDE_EMAIL = "CleaRidezimbabwe@gmail.com";
+
+  // Dynamic footer year & minimum date for consultation picker
+  document.getElementById("yearNow").textContent = new Date().getFullYear();
+  const dateInput = document.getElementById("date");
+  if (dateInput) {
+    dateInput.min = new Date().toISOString().split("T")[0];
+  }
+
+  // Mobile navigation toggle
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+  menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+  navLinks.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      navLinks.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // Build formatted enquiry message from form
+  const form = document.getElementById("bookingForm");
+  const statusMsg = document.getElementById("formMessage");
+
+  function setStatus(text, isError) {
+    statusMsg.textContent = text;
+    statusMsg.style.color = isError ? "#b42318" : "#138a32";
+  }
+
+  function buildEnquiryText() {
+    if (!form.reportValidity()) return null;
+
+    const data = new FormData(form);
+    const name = (data.get("name") || "").toString().trim();
+    const phone = (data.get("phone") || "").toString().trim();
+    const service = (data.get("service") || "").toString().trim();
+
+    if (!name || !phone || !service) {
+      setStatus("Please fill in your name, phone number, and required service.", true);
+      return null;
+    }
+
+    const lines = [
+      "Hello CleaRide Zimbabwe, I would like to make a booking / request a quotation.",
+      "",
+      "Name: " + name,
+      "Phone: " + phone,
+      "Service: " + service,
+      "Direction: " + (data.get("direction") || "Not specified"),
+      "Vehicle: " + ((data.get("make") || "").toString().trim() || "Not provided"),
+      "Year: " + ((data.get("year") || "").toString().trim() || "Not provided"),
+      "Preferred date: " + (data.get("date") || "Not specified"),
+      "Location: " + ((data.get("location") || "").toString().trim() || "Not provided"),
+      "Additional details: " + ((data.get("details") || "").toString().trim() || "None")
+    ];
+    return { text: lines.join("\n"), service: service, name: name };
+  }
+
+  // Primary action: WhatsApp
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const enquiry = buildEnquiryText();
+    if (!enquiry) return;
+
+    const waUrl = "https://wa.me/" + CLEARIDE_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(enquiry.text);
+    const popup = window.open(waUrl, "_blank", "noopener");
+    if (!popup) {
+      window.location.href = waUrl;
+    }
+    setStatus("WhatsApp opened with your enquiry ready to review and send.", false);
+  });
+
+  // Secondary action: Email fallback
+  document.getElementById("emailBtn").addEventListener("click", function () {
+    const enquiry = buildEnquiryText();
+    if (!enquiry) return;
+
+    const subject = "Vehicle Clearance Enquiry - " + enquiry.service + " (" + enquiry.name + ")";
+    window.location.href = "mailto:" + CLEARIDE_EMAIL +
+      "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(enquiry.text);
+    setStatus("Opening your email app with your enquiry details.", false);
+  });
+
+  // Secondary action: Copy to clipboard
+  document.getElementById("copyBtn").addEventListener("click", async function () {
+    const enquiry = buildEnquiryText();
+    if (!enquiry) return;
+
+    try {
+      await navigator.clipboard.writeText(enquiry.text);
+      setStatus("Enquiry copied to clipboard. You can paste it into WhatsApp or email anytime.", false);
+    } catch (err) {
+      setStatus("Could not copy automatically. Please use the WhatsApp or Email button above.", true);
+    }
+  });
+</script>
+</body>
+</html>
